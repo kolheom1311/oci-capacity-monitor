@@ -1,7 +1,7 @@
 name: OCI capacity monitor
 on:
   schedule:
-    - cron: '5-59/10 * * * *'
+    - cron: '5,15,25,35,45,55 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
