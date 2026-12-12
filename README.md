@@ -1,5 +1,5 @@
 # OCI Mumbai capacity monitor
-Checks A1 Flex (2 OCPUs, 12 GB) in Mumbai without launching instances. Scheduled checks run every five minutes only on public repositories to avoid private runner charges.
+Checks A1 Flex (2 OCPUs, 12 GB) in Mumbai without launching instances. Scheduled checks run every ten minutes only on public repositories to avoid private runner charges.
 
 Add repository secrets in Settings > Secrets and variables > Actions:
 OCI_USER, OCI_TENANCY, OCI_FINGERPRINT, OCI_PRIVATE_KEY (complete unencrypted PEM), TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID. Start your Telegram bot first. Never commit credentials. Prefer a dedicated least-privilege OCI user.
